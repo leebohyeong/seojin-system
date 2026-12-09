@@ -7,7 +7,7 @@
     "top": "Back to top" 
   },
   "header": {
-    "menus": ["Company", "Manufacturing", "Business", "ESG", "Recruit", "PR Center"]
+    "menus": ["About", "Manufacturing", "Business", "ESG", "Recruit", "PR"]
   },
   "hero": {
     "intro": {
