@@ -1,7 +1,30 @@
-* {
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+button,
+dl,
+dt,
+dd,
+figure,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ol,
+ul,
+li,
+p,
+table,
+td,
+th {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 ul, ol {
@@ -10,16 +33,16 @@ ul, ol {
 
 a {
     color: inherit;
-    list-style: none;
+    text-decoration: none;
 }
 
 button {
-    border: 0;
-    background: none;
     cursor: pointer;
+    display: block;
+    background: transparent;
+    border: 0;
 }
 
 img {
-    display: block;
-    width: 100%;
+    max-width: 100%;
 }

@@ -33,7 +33,7 @@
       { "num": 262, "unit": "개", "label": "축구장 규모의 부지 면적" }
     ]
   },
-  "capability": {
+  "manufacturing": {
     "label": "MANUFACTURING",
     "title": "사업 및 제조 역량",
     "desc": "소재 공정부터 조립 및 테스트까지 아우르는 수직계열화 프로세스 맵",

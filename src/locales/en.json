@@ -33,7 +33,7 @@
       { "num": 262, "unit": "fields", "label": "Site area in football fields" }
     ]
   },
-  "capability": {
+  "manufacturing": {
     "label": "MANUFACTURING",
     "title": "Business & Manufacturing Capabilities",
     "desc": "A vertically integrated process map, from materials to assembly and testing",

@@ -11,8 +11,6 @@ const Header = () => {
     returnObjects: true
   })
 
-  console.log(menus)
-
   const changeLang = (lang) => {
         if (lang == i18n.language) return
 
@@ -42,11 +40,11 @@ const Header = () => {
         </nav>
         <div className="lang">
           <button type='button'
-              className={i18n.language == 'ko' ? 'active' : ''}
+              className={i18n.language === 'ko' ? 'active' : ''}
               onClick={() => changeLang('ko')}
           >KOR</button>
           <button type='button'
-              className={i18n.language == 'en' ? 'active' : ''}
+              className={i18n.language === 'en' ? 'active' : ''}
               onClick={() => changeLang('en')}
           >ENG</button>
       </div>
