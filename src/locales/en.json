@@ -36,7 +36,7 @@
   "manufacturing": {
     "label": "MANUFACTURING",
     "title": "Business & Manufacturing Capabilities",
-    "desc": "A vertically integrated process map, from materials to assembly and testing",
+    "desc": "Avertically integrated process map, from materials to assembly and testing",
     "steps": [
       { 
         "name": "Materials", "sub": "Aluminum ingot / Steel plate", "cards": [

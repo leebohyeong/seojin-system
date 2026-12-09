@@ -2,7 +2,7 @@ import Header from './components/layout/Header'
 import Footer from './components/layout/Footer'
 import Hero from './components/sections/Hero'
 import About from './components/sections/About'
-import Capability from './components/sections/Capability'
+import Manufacturing from './components/sections/Manufacturing'
 import Business from './components/sections/Business'
 import Esg from './components/sections/Esg'
 import Recruit from './components/sections/Recruit'
@@ -18,7 +18,7 @@ function App() {
       <main>
         <Hero/>
         <About/>
-        <Capability/>
+        <Manufacturing/>
         <Business/>
         <Esg/>
         <Recruit/>

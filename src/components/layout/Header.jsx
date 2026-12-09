@@ -42,11 +42,11 @@ const Header = () => {
           <button type='button'
               className={i18n.language === 'ko' ? 'active' : ''}
               onClick={() => changeLang('ko')}
-          >KOR</button>
+          >KR</button>
           <button type='button'
               className={i18n.language === 'en' ? 'active' : ''}
               onClick={() => changeLang('en')}
-          >ENG</button>
+          >EN</button>
       </div>
       </div>
       
