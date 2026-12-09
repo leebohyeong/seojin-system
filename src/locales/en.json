@@ -1,0 +1,139 @@
+{
+  "common": { 
+    "prev": "Previous slide", 
+    "next": "Next slide", 
+    "pause": "Pause", 
+    "play": "Play", 
+    "top": "Back to top" 
+  },
+  "header": {
+    "menus": ["Company", "Manufacturing", "Business", "ESG", "Recruit", "PR Center"]
+  },
+  "hero": {
+    "intro": {
+      "title": ["Connecting future industries:", "a global manufacturing platform"],
+      "desc": ["With ultra-precision machining and smart factory infrastructure,", "we prepare for tomorrow's core industries, from ESS to semiconductors and EVs."]
+    },
+    "expanded": {
+      "title": ["A large-scale supply chain", "moving global markets"]
+    }
+  },
+  "about": {
+    "label": "ABOUT SEOJIN",
+    "title": ["A standard in manufacturing", "and technology since 1996"],
+    "button": "About Us",
+    "desc": [
+      "SEOJIN SYSTEM has built world-class manufacturing capabilities on advanced production infrastructure at key global sites, including the US and Vietnam, and a vertically integrated process.",
+      "We are a trusted global partner to customers in advanced industries such as energy infrastructure (ESS and SOFC), semiconductor equipment, data centers, aerospace and robot foundry."
+    ],
+    "stats": [
+      { "num": 30, "unit": "yrs", "label": "Since our founding in 1996" },
+      { "num": 14000, "unit": "+", "label": "Employees worldwide" },
+      { "num": 6, "unit": "countries", "label": "Global network" },
+      { "num": 262, "unit": "fields", "label": "Site area in football fields" }
+    ]
+  },
+  "capability": {
+    "label": "MANUFACTURING",
+    "title": "Business & Manufacturing Capabilities",
+    "desc": "A vertically integrated process map, from materials to assembly and testing",
+    "steps": [
+      { 
+        "name": "Materials", "sub": "Aluminum ingot / Steel plate", "cards": [
+          { "name": "Aluminum Alloy Ingot", "desc": "We produce aluminum alloy ingots to secure raw materials in-house." },
+          { "name": "Billet", "desc": "We produce our own billets, the basis for extrusion." },
+          { "name": "Steel Plate Processing", "desc": "We build durable structures through cutting, bending and welding." }
+        ] 
+      },
+      { 
+        "name": "Forming", "sub": "Die casting, Injection", "cards": [
+          { "name": "Die Casting", "desc": "We link mold design, casting, post-processing and precision machining." },
+          { "name": "Extrusion", "desc": "We produce dimensionally precise extrusions from our own billets." },
+          { "name": "Injection Molding", "desc": "We link injection molding with coating, printing and shipping." }
+        ] 
+      },
+      { 
+          "name": "Machining / Sheet Metal", "sub": "NCT, LASER", "cards": [
+          { "name": "CNC / MCT", "desc": "Precision cutting under computer numerical control brings drawings to life." },
+          { "name": "NCT", "desc": "Automated punching consistently forms complex shapes in steel plate." },
+          { "name": "Laser", "desc": "We precisely cut metal sheets of various thicknesses and materials." }
+        ] 
+      },
+      { 
+          "name": "Finishing", "sub": "Shot blasting, Sanding", "cards": [
+          { "name": "Shot Blasting", "desc": "Removes surface impurities and improves paint adhesion." },
+          { "name": "Sanding", "desc": "Refines the surface grain for a uniform texture." },
+          { "name": "Deburring", "desc": "Removes sharp burrs and edges." }
+        ] 
+      },
+      { 
+        "name": "Surface Treatment", "sub": "Anodizing, Plating", "cards": [
+          { "name": "Plating & Painting", "desc": "Improves appearance, corrosion resistance and wear resistance." },
+          { "name": "TRI Process", "desc": "We clean off surface contaminants and manage the process through drying." },
+          { "name": "Anodizing", "desc": "Forms an oxide layer on aluminum for added durability." },
+          { "name": "Chromate Treatment", "desc": "Inhibits corrosion while maintaining conductivity." }
+        ] 
+      },
+      { 
+          "name": "Assembly & Testing", "sub": "Assembly, Testing", "cards": [
+          { "name": "Assembly", "desc": "We handle raw material sourcing, assembly and shipping on an EMS basis." },
+          { "name": "Testing", "desc": "Leak testing and X-ray inspection verify final quality." }
+        ] 
+      }
+    ]
+  },
+  "business": {
+    "label": "BUSINESS",
+    "title": "Our Business",
+    "link": "Learn more",
+    "items": [
+      { "eng": "", "name": "ESS & SOFC", "desc": "Our vertically integrated manufacturing delivers complete ESS products and key SOFC structures and parts to customer specifications.", "tags": ["Complete ESS", "SOFC structures & parts"] },
+      { "eng": "", "name": "Semiconductor", "desc": "From material processing to module assembly, we provide precision parts assembly and supply solutions.", "tags": ["EFEM", "Power Box", "VAF"] },
+      { "eng": "", "name": "Data Center", "desc": "We are expanding from cast telecom components into core data center parts.", "tags": ["Heatsink", "Filter", "Cover", "PCB", "Chassis"] },
+      { "eng": "", "name": "Robot Foundry", "desc": "Centered on humanoid joint actuator parts, we serve everything from collaborative to industrial robots.", "tags": ["Joint actuator parts"] },
+      { "eng": "", "name": "Aerospace", "desc": "We produce aerospace parts with precision machining and global production infrastructure.", "tags": ["Launch vehicle aft dome", "Gateway network parts"] },
+      { "eng": "", "name": "EV & Battery", "desc": "We produce precision EV parts from aluminum, alloys and steel.", "tags": ["Battery pack frame/housing", "Motor & charger housing"] }
+    ]
+  },
+  "esg": {
+    "label": "TOP 6 ESG STRATEGIES DIRECTION",
+    "title": "Six ESG Strategic Directions",
+    "desc": "Guided by our vision of a “sustainable global metal platform leading low-carbon manufacturing,” we put our six ESG strategies, ‘SEOJIN’, into practice across our management.",
+    "items": [
+      { "letter": "S", "eng": "", "name": "Sustainable Innovation", "tags": ["R&D investment", "Eco-friendly products", "Sustainable production processes"] },
+      { "letter": "E", "eng": "", "name": "Ethical Responsibility", "tags": ["Ethics & compliance", "Corporate transparency", "Human rights & working conditions"] },
+      { "letter": "O", "eng": "", "name": "Operational Efficiency", "tags": ["Smart manufacturing", "Energy efficiency", "Workplace & employee safety"] },
+      { "letter": "J", "eng": "", "name": "Just Partnership", "tags": ["Supply chain risk management", "Fair trade & shared growth", "ESG support for partners"] },
+      { "letter": "I", "eng": "", "name": "Inclusive Growth", "tags": ["Community contribution", "Employee development", "Diversity & inclusion"] },
+      { "letter": "N", "eng": "", "name": "Nature-Friendly Future", "tags": ["Climate action", "Circular economy & recycling", "Hazardous substance reduction"] }
+    ]
+  },
+  "recruit": {
+    "title": "We're looking for talent to grow with",
+    "desc": ["Join SEOJIN SYSTEM and move toward a better future through change and innovation.", "We look forward to meeting passionate people."],
+    "jobs": "Job Openings",
+    "apply": "Apply Now"
+  },
+  "pr": {
+    "label": "PR CENTER",
+    "title": "PR Center",
+    "desc": ["We share SEOJIN SYSTEM's sustainable growth and business results,", "and provide accurate, transparent investor information."],
+    "link": "Learn more",
+    "items": [
+      { "title": "SEOJIN SYSTEM grows in both chip equipment and ESS; target price raised to KRW 70,000", "date": "2026.12.01" },
+      { "title": "SEOJIN SYSTEM's SOFC orders for Bloom Energy top KRW 350 billion", "date": "2026.12.01" },
+      { "title": "", "date": "2026.12.01" }
+    ]
+  },
+  "footer": {
+    "menus": ["Company", "Manufacturing", "Business", "ESG", "Recruit", "PR Center"],
+    "info": ["CEO Jeon Dong-kyu", "Business Reg. No. 122-81-97712", "TEL +82-32-506-2760", "FAX +82-32-506-5760"],
+    "addresses": [
+      { "label": "Korea HQ", "value": "20-22 Saneop-ro, Bucheon-si, Gyeonggi-do, Korea" },
+      { "label": "Vietnam", "value": "B1, B2, B3, B6, B7 Lot, Song Khe - Noi Hoang Industrial Park (North), Song Khe commune, Bac Giang city, Bac Giang province, Vietnam" },
+      { "label": "USA", "value": "8 Corporate Park, Suite 230, Irvine, CA 92606" }
+    ],
+    "privacy": "Privacy Policy",
+    "copy": "© 2026 SEOJIN SYSTEM. All rights reserved."
+  }
+}
