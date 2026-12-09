@@ -1,8 +1,9 @@
 import React from 'react'
+import './Hero.scss'
 
 const Hero = () => {
   return (
-    <div>Hero</div>
+    <div className='hero'>Hero</div>
   )
 }
 
