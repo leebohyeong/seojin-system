@@ -1,8 +1,11 @@
 import React from 'react'
+import './Logo.scss'
 
 const Logo = () => {
   return (
-    <div>Logo</div>
+    <a href="#" className='site-logo'>
+      
+    </a>
   )
 }
 
