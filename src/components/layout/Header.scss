@@ -1,31 +1,53 @@
-@use 'functions' as *;
+@use "functions" as *;
 
-.site-header  {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 10;
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
 
-    &__inner {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        max-width: var(--max-width);
-        margin: 0 auto;
-        padding: rem(10) var(--gutter);
-    }
-}
-
-.gnb {
+  &__inner {
     display: flex;
-    color: var(--color-white);
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: rem(10) var(--gutter);
+  }
 }
 
-.lang {
-    display: flex;
+// .nav {
+//   display: flex;
+//   color: var(--color-white);
 
-    button {
-        color: var(--color-white);
-    }
-}
+//   &__item {
+//     display: block;
+//     padding: rem(12) rem(10);
+//   }
+// }
+
+// .lang {
+//   display: flex;
+
+//   button {
+//     position: relative;
+//     padding: 12px;
+//     color: var(--color-text-sub);
+
+//     &.active {
+//       color: var(--color-white);
+//     }
+
+//     &:last-child::before {
+//       content: "";
+//       position: absolute;
+//       top: 50%;
+//       left: 0;
+//       width: 2px;
+//       height: 14px;
+//       transform: translateY(-50%);
+//       background-color: var(--color-primary);
+//     }
+//   }
+// }
