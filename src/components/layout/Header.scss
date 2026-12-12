@@ -1,4 +1,4 @@
-@use "functions" as *;
+@use 'functions' as *;
 
 .site-header {
   position: fixed;
@@ -6,48 +6,69 @@
   left: 0;
   width: 100%;
   z-index: 10;
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    box-shadow 0.3s;
+  color: var(--color-white);
+
+  &.is-scrolled {
+    background-color: var(--color-white);
+    color: var(--color-text);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  }
 
   &__inner {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: rem(40);
     max-width: var(--max-width);
     margin: 0 auto;
     padding: rem(10) var(--gutter);
   }
+
+  &__nav {
+    flex: 0 1 rem(711);
+
+    ul {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    &-link {
+      display: block;
+      padding: rem(20) rem(10);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+  }
+
+  &__lang {
+    display: flex;
+
+    &-btn {
+      position: relative;
+      padding: 12px;
+      color: var(--color-text-sub);
+      font-family: var(--font-en);
+      font-size: rem(14);
+      font-weight: 700;
+
+      &:last-child::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 2px;
+        height: 14px;
+        transform: translateY(-50%);
+        background-color: var(--color-primary);
+      }
+
+      &.is-active {
+        color: inherit;
+      }
+    }
+  }
 }
-
-// .nav {
-//   display: flex;
-//   color: var(--color-white);
-
-//   &__item {
-//     display: block;
-//     padding: rem(12) rem(10);
-//   }
-// }
-
-// .lang {
-//   display: flex;
-
-//   button {
-//     position: relative;
-//     padding: 12px;
-//     color: var(--color-text-sub);
-
-//     &.active {
-//       color: var(--color-white);
-//     }
-
-//     &:last-child::before {
-//       content: "";
-//       position: absolute;
-//       top: 50%;
-//       left: 0;
-//       width: 2px;
-//       height: 14px;
-//       transform: translateY(-50%);
-//       background-color: var(--color-primary);
-//     }
-//   }
-// }

@@ -1,6 +1,27 @@
-@use "functions" as *;
+@use 'functions' as *;
 
 .logo {
-  display: block;
-  padding: rem(10) 0;
+  display: grid;
+  flex-shrink: 0;
+
+  img {
+    grid-area: 1 / 1;
+    width: auto;
+    height: rem(40);
+    transition: opacity 0.3s;
+  }
+
+  img:last-child {
+    opacity: 0;
+  }
+}
+
+.site-header.is-scrolled .logo {
+  img:first-child {
+    opacity: 0;
+  }
+
+  img:last-child {
+    opacity: 1;
+  }
 }

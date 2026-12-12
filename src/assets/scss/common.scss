@@ -1,24 +1,29 @@
 :root {
-    //font
-    --font-base: 'Noto Sans KR Variable', sans-serif;
-    --font-en: 'Montserrat Variable', 'Noto Sans KR Variable', sans-serif;
+  //font
+  --font-base: 'Noto Sans KR Variable', sans-serif;
+  --font-en: 'Montserrat Variable', 'Noto Sans KR Variable', sans-serif;
 
-    //Size
-    --max-width: 1440px;
-    --gutter: 1.25rem; //20px
+  //Size
+  --max-width: 1440px;
+  --gutter: 1.25rem; //20px
 
-    //Colors
-    --color-primary: #0A7CFF;
-    --color-primary--soft: #B8C0CC;
-    --color-text: #14171C;
-    --color-text-sub: #6B7078;
-    --color-border: #CFD2D6;
-    --color-bg: #F4F4F4;
-    --color-bg--black: #010204;
-    --color-navy: #07101F;
-    --color-white: #fff;
+  //Colors
+  --color-primary: #0a7cff;
+  --color-primary--soft: #b8c0cc;
+  --color-text: #14171c;
+  --color-text-sub: #6b7078;
+  --color-border: #cfd2d6;
+  --color-bg: #f4f4f4;
+  --color-bg--black: #010204;
+  --color-navy: #07101f;
+  --color-white: #fff;
 }
 
 body {
-    font-family: var(--font-base);
+  font-family: var(--font-base);
+  line-height: 1.5;
+}
+
+html[lang='en'] body {
+  font-family: var(--font-en);
 }

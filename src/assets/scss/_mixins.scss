@@ -6,4 +6,13 @@ $breakpoints: (
     'mobile': 390px
 );
 
+// 사용: @include respond(tablet) { ... }  →  @media (max-width: 768px)
+@mixin respond($name) {
+    @if not map.has-key($breakpoints, $name) {
+        @error "Unknown breakpoint: #{$name}";
+    }
+    @media (max-width: map.get($breakpoints, $name)) {
+        @content;
+    }
+}
 
