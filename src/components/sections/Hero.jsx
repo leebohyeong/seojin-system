@@ -12,39 +12,45 @@ const Hero = () => {
   const { t } = useTranslation();
   const title = t('hero.intro.title', { returnObjects: true });
   const desc = t('hero.intro.desc', { returnObjects: true });
+  const expanded = t('hero.expanded.title', { returnObjects: true });
 
   const heroRef = useRef(null);
+  const textRef = useRef(null);
   const videoRef = useRef(null);
+  const expandedRef = useRef(null);
+  const expandedTitleRef = useRef(null);
 
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
 
-      mm.add('(min-width: 1025px)', () => {
-        gsap.fromTo(
-          videoRef.current,
-          {
-            left: '27%',
-            top: '44%',
-            width: '46%',
-            height: () => (heroRef.current.offsetWidth * 0.46 * 9) / 16,
+      mm.add('(min-width: 768px)', () => {
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: heroRef.current,
+            start: 'top top',
+            end: '+=150%',
+            pin: true,
+            scrub: 0.6,
+            invalidateOnRefresh: true,
           },
-          {
-            left: '0%',
-            top: '0%',
-            width: '100%',
-            height: '100%',
-            ease: 'none',
-            scrollTrigger: {
-              trigger: heroRef.current,
-              start: 'top top',
-              end: '+=150%',
-              pin: true,
-              scrub: 0.6,
-              invalidateOnRefresh: true,
+        });
+
+        tl.to(textRef.current, { autoAlpha: 0, y: -60, duration: 0.4 }, 0)
+          .fromTo(
+            videoRef.current,
+            {
+              left: '27%',
+              top: '44%',
+              width: '46%',
+              height: () => (heroRef.current.offsetWidth * 0.46 * 9) / 16,
             },
-          },
-        );
+            { left: '0%', top: '0%', width: '100%', height: '100%', duration: 1, ease: 'none' },
+            0,
+          )
+          .to(expandedRef.current, { opacity: 1, duration: 0.35 }, 0.85)
+          .fromTo(expandedTitleRef.current, { y: 60 }, { y: 0, duration: 0.35 }, 0.85)
+          .to({}, { duration: 0.3 }, 1);
       });
     },
     { scope: heroRef },
@@ -52,7 +58,7 @@ const Hero = () => {
 
   return (
     <section ref={heroRef} className="hero">
-      <div className="hero__text">
+      <div ref={textRef} className="hero__text">
         <h1 className="hero__title">
           {title[0]} <strong>{title[1]}</strong>
         </h1>
@@ -70,6 +76,13 @@ const Hero = () => {
         loop
         playsInline
       />
+      <div ref={expandedRef} className="hero__expanded">
+        <h2 ref={expandedTitleRef} className="hero__expanded-title">
+          {expanded[0]}
+          <br />
+          {expanded[1]}
+        </h2>
+      </div>
     </section>
   );
 };

@@ -13,8 +13,8 @@
     gap: rem(20);
     position: absolute;
     inset: 18% 0 auto;
-    max-width: var(--max-width);
     width: 100%;
+    max-width: var(--max-width);
     margin: 0 auto;
     padding: 0 var(--gutter);
     color: var(--color-white);
@@ -46,6 +46,25 @@
     width: 46%;
     aspect-ratio: 16/9;
     object-fit: cover;
+  }
+
+  &__expanded {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 var(--gutter);
+    color: var(--color-white);
+    background-color: rgba(4, 8, 18, 0.55);
+    text-align: center;
+    word-break: keep-all;
+    opacity: 0;
+  }
+
+  &__expanded-title {
+    font-size: clamp(#{rem(40)}, 4vw, #{rem(60)});
+    line-height: 1.3;
   }
 }
 
