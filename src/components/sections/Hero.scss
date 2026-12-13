@@ -1,6 +1,54 @@
 @use 'functions' as *;
 
 .hero {
-    height: 100vh;
-    background-color: var(--color-navy);
+  overflow: hidden;
+  position: relative;
+  height: 100vh;
+  min-height: 720px;
+  background-color: var(--color-navy);
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: rem(20);
+    position: absolute;
+    inset: 18% 0 auto;
+    max-width: var(--max-width);
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+    color: var(--color-white);
+    text-align: center;
+  }
+
+  &__title {
+    font-size: clamp(rem(50), 5vw, rem(60));
+    font-weight: 700;
+    line-height: 1.2;
+
+    strong {
+      white-space: nowrap;
+      color: var(--color-primary);
+      font-weight: inherit;
+    }
+  }
+
+  &__desc {
+    color: var(--color-primary-soft);
+    font-size: rem(20);
+    font-weight: 500;
+  }
+
+  &__video {
+    position: absolute;
+    top: 44%;
+    left: 27%;
+    width: 46%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+  }
+}
+
+html[lang='en'] .hero__title {
+  font-size: clamp(#{rem(36)}, 3vw, #{rem(48)});
 }
