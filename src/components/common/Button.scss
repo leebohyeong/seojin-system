@@ -1,0 +1,24 @@
+@use 'functions' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: rem(5);
+  height: rem(43);
+  padding: 0 rem(32);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--color-text);
+  font-size: rem(14);
+  cursor: pointer;
+
+  &__arrow {
+    font-size: rem(14);
+  }
+
+  &--outline {
+    border-color: var(--color-border);
+    color: var(--color-text);
+  }
+}
