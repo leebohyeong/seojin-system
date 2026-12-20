@@ -1,32 +1,49 @@
-import Header from './components/layout/Header'
-import Footer from './components/layout/Footer'
-import Hero from './components/sections/Hero'
-import About from './components/sections/About'
-import Manufacturing from './components/sections/Manufacturing'
-import Business from './components/sections/Business'
-import Esg from './components/sections/Esg'
-import Recruit from './components/sections/Recruit'
-import Pr from './components/sections/Pr'
-
+import { useEffect } from 'react';
+import Lenis from 'lenis';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Header from './components/layout/Header';
+import Footer from './components/layout/Footer';
+import Hero from './components/sections/Hero';
+import About from './components/sections/About';
+import Manufacturing from './components/sections/Manufacturing';
+import Business from './components/sections/Business';
+import Esg from './components/sections/Esg';
+import Recruit from './components/sections/Recruit';
+import Pr from './components/sections/Pr';
 
 function App() {
-  
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const lenis = new Lenis({ anchors: true });
+    lenis.on('scroll', ScrollTrigger.update);
+
+    const tick = (time) => lenis.raf(time * 1000);
+    gsap.ticker.add(tick);
+    gsap.ticker.lagSmoothing(0);
+
+    return () => {
+      gsap.ticker.remove(tick);
+      lenis.destroy();
+    };
+  }, []);
 
   return (
     <>
-      <Header/>
+      <Header />
       <main>
-        <Hero/>
-        <About/>
-        <Manufacturing/>
-        <Business/>
-        <Esg/>
-        <Recruit/>
-        <Pr/>
+        <Hero />
+        <About />
+        <Manufacturing />
+        <Business />
+        <Esg />
+        <Recruit />
+        <Pr />
       </main>
       <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
