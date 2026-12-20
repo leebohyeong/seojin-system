@@ -42,7 +42,7 @@
   &__video {
     position: absolute;
     top: 44%;
-    left: calc((100% - max(46%, #{rem(600)})));
+    left: calc((100% - max(46%, #{rem(600)})) / 2);
     width: max(46%, #{rem(600)});
     aspect-ratio: 16/9;
     object-fit: cover;
