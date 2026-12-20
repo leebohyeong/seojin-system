@@ -24,7 +24,8 @@ const Hero = () => {
     () => {
       const mm = gsap.matchMedia();
 
-      mm.add('(min-width: 768px)', () => {
+      mm.add('(min-width: 769px)', () => {
+        const startW = () => Math.max(heroRef.current.offsetWidth * 0.46, 600);
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger: heroRef.current,
@@ -40,10 +41,10 @@ const Hero = () => {
           .fromTo(
             videoRef.current,
             {
-              left: '27%',
+              left: () => (heroRef.current.offsetWidth - startW()) / 2,
               top: '44%',
-              width: '46%',
-              height: () => (heroRef.current.offsetWidth * 0.46 * 9) / 16,
+              width: startW,
+              height: () => (startW() * 9) / 16,
             },
             { left: '0%', top: '0%', width: '100%', height: '100%', duration: 1, ease: 'none' },
             0,
