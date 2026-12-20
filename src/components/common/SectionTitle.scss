@@ -1,0 +1,39 @@
+@use 'functions' as *;
+@use 'mixins' as *;
+
+.section-title {
+  // 글자색은 부모 섹션에서 바뀔 수 있도록 상속하지 않고 변수로 둔다
+  &__label {
+    color: var(--color-text-sub);
+    font-family: var(--font-en);
+    font-size: rem(13);
+    font-weight: 700;
+    letter-spacing: 0.154em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    margin-top: rem(8);
+    color: var(--color-text);
+    font-size: rem(32);
+    font-weight: 700;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+
+  &__line {
+    display: block;
+
+    @include respond(ipad) {
+      display: inline;
+    }
+  }
+
+  &__desc {
+    margin-top: rem(14);
+    color: var(--color-text-sub);
+    font-size: rem(14);
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+}
