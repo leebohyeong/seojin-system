@@ -39,7 +39,7 @@
   "manufacturing": {
     "label": "MANUFACTURING",
     "title": "Business & Manufacturing Capabilities",
-    "desc": "Avertically integrated process map, from materials to assembly and testing",
+    "desc": "A vertically integrated process map, from materials to assembly and testing",
     "steps": [
       {
         "name": "Materials",
@@ -116,11 +116,7 @@
             "name": "TRI Process",
             "desc": "We clean off surface contaminants and manage the process through drying."
           },
-          { "name": "Anodizing", "desc": "Forms an oxide layer on aluminum for added durability." },
-          {
-            "name": "Chromate Treatment",
-            "desc": "Inhibits corrosion while maintaining conductivity."
-          }
+          { "name": "Anodizing", "desc": "Forms an oxide layer on aluminum for added durability." }
         ]
       },
       {
