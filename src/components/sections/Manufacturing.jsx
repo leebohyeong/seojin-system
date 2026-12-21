@@ -51,7 +51,7 @@ const Manufacturing = () => {
           title={t('manufacturing.title')}
           desc={t('manufacturing.desc')}
         />
-        <div className="manufacturing__contents">
+        <div className="manufacturing__content">
           <div className="manufacturing__tabs" role="tablist">
             {steps.map((step, i) => (
               <button
@@ -94,7 +94,7 @@ const Manufacturing = () => {
                 <div className="manufacturing__card-img">
                   <img src={getImage(active + 1, i + 1)} alt="" loading="lazy" />
                 </div>
-                <div className="manufacturing__card-contents">
+                <div className="manufacturing__card-content">
                   <p className="manufacturing__card-num">{String(i + 1).padStart(2, '0')}</p>
                   <strong className="manufacturing__card-name">{card.name}</strong>
                   <p className="manufacturing__card-desc">{card.desc}</p>

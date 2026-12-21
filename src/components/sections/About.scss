@@ -30,6 +30,7 @@
     color: var(--color-text-sub);
 
     &-text {
+      word-break: keep-all;
       line-height: 1.7;
     }
   }

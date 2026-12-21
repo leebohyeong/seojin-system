@@ -13,7 +13,7 @@
     @include inner;
   }
 
-  &__contents {
+  &__content {
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -137,7 +137,7 @@
       object-fit: cover;
     }
 
-    &-contents {
+    &-content {
       display: flex;
       flex-direction: column;
       gap: rem(8);

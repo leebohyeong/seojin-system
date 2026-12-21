@@ -105,7 +105,7 @@
   "business": {
     "label": "BUSINESS",
     "title": "사업분야",
-    "link": "더 알아보기",
+    "desc": "핵심 첨단 산업의 고부가 부품부터 완제품까지,\n독보적인 수직계열화로 최적의 비즈니스 가치를 실현합니다.",
     "items": [
       {
         "eng": "ESS & SOFC",
