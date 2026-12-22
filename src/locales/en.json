@@ -228,20 +228,14 @@
   },
   "recruit": {
     "title": "We're looking for talent to grow with",
-    "desc": [
-      "Join SEOJIN SYSTEM and move toward a better future through change and innovation.",
-      "We look forward to meeting passionate people."
-    ],
+    "desc": "Join SEOJIN SYSTEM and move toward a better future through change and innovation.\nWe look forward to meeting passionate people.",
     "jobs": "Job Openings",
     "apply": "Apply Now"
   },
   "pr": {
     "label": "PR CENTER",
     "title": "PR Center",
-    "desc": [
-      "We share SEOJIN SYSTEM's sustainable growth and business results,",
-      "and provide accurate, transparent investor information."
-    ],
+    "desc": "We share SEOJIN SYSTEM's sustainable growth and business results,\nand provide accurate, transparent investor information.",
     "link": "Learn more",
     "items": [
       {
