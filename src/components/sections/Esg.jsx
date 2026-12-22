@@ -16,18 +16,23 @@ const Esg = () => {
 
   useGSAP(
     () => {
+      const style = getComputedStyle(document.documentElement);
+      const baseColor = style.getPropertyValue('--color-border').trim();
+      const activeColor = style.getPropertyValue('--color-primary').trim();
+
       gsap.utils.toArray('.esg__item').forEach((item) => {
         gsap.fromTo(
           item.querySelector('.esg__letter'),
-          { color: '#cfd2d6' },
+          { color: baseColor },
           {
-            color: '#0a7cff',
+            color: activeColor,
             ease: 'none',
             scrollTrigger: {
               trigger: item,
-              start: 'top 85%',
-              end: 'top 40%',
+              start: 'top 25%',
+              end: 'top 10%',
               scrub: true,
+              // markers: true,
             },
           },
         );

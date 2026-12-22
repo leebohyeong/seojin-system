@@ -8,7 +8,11 @@
     display: flex;
     align-items: flex-start;
     position: relative;
-    gap: rem(100);
+    gap: rem(20);
+
+    html[lang='en'] & {
+      gap: rem(100);
+    }
 
     @include inner;
   }

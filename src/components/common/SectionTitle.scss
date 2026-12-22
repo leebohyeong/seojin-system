@@ -2,8 +2,6 @@
 @use 'mixins' as *;
 
 .section-title {
-  line-height: normal;
-
   &__label {
     color: var(--color-text-sub);
     font-family: var(--font-en);
@@ -11,6 +9,7 @@
     font-weight: 700;
     letter-spacing: 0.154em;
     text-transform: uppercase;
+    line-height: normal;
   }
 
   &__title {
@@ -18,7 +17,7 @@
     color: var(--color-text);
     font-size: rem(32);
     font-weight: 700;
-    line-height: 1.4;
+    line-height: normal;
     word-break: keep-all;
   }
 
@@ -34,7 +33,7 @@
     margin-top: rem(14);
     color: var(--color-text-sub);
     font-size: rem(14);
-    line-height: 1.7;
+    line-height: rem(24);
     word-break: keep-all;
     white-space: pre-line;
 
