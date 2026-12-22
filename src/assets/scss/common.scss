@@ -21,7 +21,7 @@
 }
 
 body {
-  overflow: hidden;
+  overflow-x: clip;
   font-family: var(--font-base);
   line-height: 1.5;
 }

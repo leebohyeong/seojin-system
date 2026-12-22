@@ -11,8 +11,6 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 const Esg = () => {
   const { t } = useTranslation();
   const items = t('esg.items', { returnObjects: true });
-  console.log(items);
-  console.log(items[0].letter);
 
   const sectionRef = useRef(null);
 
