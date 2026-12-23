@@ -238,10 +238,10 @@
     "desc": "We share SEOJIN SYSTEM's sustainable growth and business results,\nand provide accurate, transparent investor information.",
     "link": "Learn more",
     "items": [
-      { "title": "[Money Today] SEOJIN SYSTEM's cumulative SOFC orders for Bloom Energy top KRW 350 billion", "date": "2026.11.26" },
-      { "title": "[Edaily] SEOJIN SYSTEM's mid-to-long-term growth outlook remains valid; 'Buy' rating – iM Securities", "date": "2026.10.26" },
-      { "title": "[Edaily] SEOJIN SYSTEM halts non-core business in Vietnam, focusing on core ESS and semiconductor equipment businesses", "date": "2026.09.30" },
-      { "title": "[Money Today] SEOJIN SYSTEM signs contract manufacturing agreement with Samsung SDI for battery enclosures for North American ESS", "date": "2026.06.29" }
+      { "title": "[Money Today] SEOJIN SYSTEM's cumulative SOFC orders for Bloom Energy top KRW 350 billion", "date": "2026.11.26", "url": "#" },
+      { "title": "[Edaily] SEOJIN SYSTEM's mid-to-long-term growth outlook remains valid; 'Buy' rating – iM Securities", "date": "2026.10.26", "url": "#" },
+      { "title": "[Edaily] SEOJIN SYSTEM halts non-core business in Vietnam, focusing on core ESS and semiconductor equipment businesses", "date": "2026.09.30", "url": "#" },
+      { "title": "[Money Today] SEOJIN SYSTEM signs contract manufacturing agreement with Samsung SDI for battery enclosures for North American ESS", "date": "2026.06.29", "url": "#" }
     ]
   },
   "footer": {
