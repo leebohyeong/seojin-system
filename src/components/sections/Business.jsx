@@ -4,10 +4,12 @@ import clsx from 'clsx';
 import SectionTitle from '../common/SectionTitle';
 import './Business.scss';
 
-const imageFiles = import.meta.glob('../../assets/images/business/*.jpg', {
-  eager: true,
-  import: 'default',
-});
+const imageFiles = Object.values(
+  import.meta.glob('../../assets/images/business/*.jpg', {
+    eager: true,
+    import: 'default',
+  }),
+);
 
 const Business = () => {
   const { t } = useTranslation();
@@ -33,12 +35,7 @@ const Business = () => {
                 onClick={() => setActive(i)}
                 onMouseEnter={() => setActive(i)}
               >
-                <img
-                  className="business__img"
-                  src={imageFiles[`../../assets/images/business/business0${i + 1}.jpg`]}
-                  alt=""
-                  loading="lazy"
-                />
+                <img className="business__img" src={imageFiles[i]} alt="" loading="lazy" />
                 <span className="business__content">
                   <span className="business__num">{String(i + 1).padStart(2, '0')}</span>
                   <span className="business__text">
