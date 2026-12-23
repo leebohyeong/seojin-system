@@ -15,10 +15,21 @@
 
   &__arrow {
     font-size: rem(14);
+    color: inherit;
   }
 
   &--outline {
     border-color: var(--color-border);
     color: var(--color-text);
+  }
+
+  &--outline-white {
+    border-color: var(--color-white);
+    color: var(--color-white);
+  }
+
+  &--white {
+    background-color: var(--color-white);
+    border-color: transparent;
   }
 }
