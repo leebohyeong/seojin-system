@@ -5,6 +5,8 @@
   background-color: var(--color-white);
 
   &__inner {
+    @include inner;
+
     display: flex;
     align-items: flex-start;
     position: relative;
@@ -13,8 +15,6 @@
     html[lang='en'] & {
       gap: rem(100);
     }
-
-    @include inner;
   }
 
   &__intro {

@@ -14,6 +14,8 @@
   }
 
   &__inner {
+    @include inner;
+
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -22,8 +24,6 @@
     position: relative;
     color: var(--color-white);
     text-align: center;
-
-    @include inner;
   }
 
   &__title {

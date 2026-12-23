@@ -10,10 +10,10 @@
   }
 
   &__inner {
+    @include inner;
+
     display: flex;
     gap: rem(60);
-
-    @include inner;
   }
 
   &__intro {
