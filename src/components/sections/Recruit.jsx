@@ -9,8 +9,10 @@ const Recruit = () => {
   return (
     <section id="recruit" className="recruit">
       <div className="recruit__inner">
-        <h2 className="recruit__title">{t('recruit.title')}</h2>
-        <p className="recruit__desc">{t('recruit.desc')}</p>
+        <div className="recruit__head">
+          <h2 className="recruit__title">{t('recruit.title')}</h2>
+          <p className="recruit__desc">{t('recruit.desc')}</p>
+        </div>
         <div className="recruit__buttons">
           <Button href="#" variant="white">
             {t('recruit.jobs')}

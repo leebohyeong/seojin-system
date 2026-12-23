@@ -1,0 +1,43 @@
+@use 'functions' as *;
+@use 'mixins' as *;
+
+.recruit {
+  position: relative;
+  background: url('../../assets/images/recruit/recruit_bg.jpg') no-repeat center/cover;
+  background-attachment: fixed;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(1, 2, 4, 0.5);
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: rem(40);
+    position: relative;
+    color: var(--color-white);
+    text-align: center;
+
+    @include inner;
+  }
+
+  &__title {
+    font-size: rem(40);
+    font-weight: 700;
+  }
+
+  &__desc {
+    margin-top: rem(14);
+    white-space: pre-line;
+  }
+
+  &__buttons {
+    display: flex;
+    gap: rem(14);
+  }
+}
