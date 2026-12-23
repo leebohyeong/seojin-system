@@ -1,13 +1,11 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import SectionTitle from '../common/SectionTitle';
-import Button from '../common/Button';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faCircleArrowRight } from '@fortawesome/free-solid-svg-icons';
+import { faAngleLeft, faAngleRight, faCircleArrowRight } from '@fortawesome/free-solid-svg-icons';
+import SectionTitle from '../common/SectionTitle';
 import 'swiper/css';
-import 'swiper/css/navigation';
 import './Pr.scss';
 
 const imageFiles = Object.values(
@@ -28,20 +26,37 @@ const Pr = () => {
           <SectionTitle label={t('pr.label')} title={t('pr.title')} desc={t('pr.desc')} />
           <a href="#" className="pr__more">
             {t('pr.link')}
-            <FontAwesomeIcon icon={faCircleArrowRight} className="pr__arrow" />
+            <FontAwesomeIcon icon={faCircleArrowRight} className="pr__more-icon" />
           </a>
+          <div className="pr__nav">
+            <button type="button" className="pr__nav-btn pr__prev" aria-label={t('common.prev')}>
+              <FontAwesomeIcon icon={faAngleLeft} />
+            </button>
+            <button type="button" className="pr__nav-btn pr__next" aria-label={t('common.next')}>
+              <FontAwesomeIcon icon={faAngleRight} />
+            </button>
+          </div>
         </div>
-        <div className="pr__list">
+
+        <Swiper
+          className="pr__list"
+          modules={[Navigation]}
+          navigation={{ prevEl: '.pr__prev', nextEl: '.pr__next' }}
+          slidesPerView="auto"
+          spaceBetween={24}
+        >
           {items.map((item, i) => (
-            <div key={item.title} className="pr__item">
-              <img className="pr__img" src={imageFiles[i]} alt="" />
-              <div className="pr__text">
-                <h2 className="pr__title">{item.title}</h2>
+            <SwiperSlide key={item.title} className="pr__item">
+              <a href={item.url} target="_blank" rel="noopener noreferrer" className="pr__card">
+                <div className="pr__thumb">
+                  <img className="pr__img" src={imageFiles[i]} alt="" />
+                </div>
+                <h3 className="pr__title">{item.title}</h3>
                 <p className="pr__date">{item.date}</p>
-              </div>
-            </div>
+              </a>
+            </SwiperSlide>
           ))}
-        </div>
+        </Swiper>
       </div>
     </section>
   );

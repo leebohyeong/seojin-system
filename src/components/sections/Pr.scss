@@ -5,38 +5,93 @@
   overflow: hidden;
   background-color: var(--color-white);
 
+  .section-title__desc {
+    white-space: normal;
+  }
+
   &__inner {
     display: flex;
     gap: rem(60);
-    position: relative;
-    left: 12%;
-    padding: var(--section-py) var(--gutter);
+
+    @include inner;
   }
 
   &__intro {
-    min-width: rem(440);
+    flex-shrink: 0;
+    width: clamp(260px, 23vw, 440px);
   }
 
   &__more {
     display: inline-block;
     margin-top: rem(14);
     padding: rem(4) 0;
+    color: var(--color-text);
     font-size: rem(14);
+    font-weight: 700;
+
+    &-icon {
+      margin-left: rem(4);
+    }
   }
 
-  &__arrow {
-    margin-left: rem(4);
+  &__nav {
+    display: flex;
+    gap: rem(14);
+    margin-top: rem(40);
+  }
+
+  &__nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: rem(48);
+    height: rem(48);
+    border: 2px solid var(--color-border);
+    border-radius: 50%;
+    background: none;
+    color: var(--color-text-sub);
+    font-size: rem(16);
+    cursor: pointer;
+
+    &:hover:not(.swiper-button-disabled) {
+      background-color: var(--color-primary);
+      border-color: transparent;
+      color: var(--color-white);
+    }
+
+    &.swiper-button-disabled {
+      opacity: 0.3;
+      cursor: default;
+    }
+  }
+
+  &__list {
+    flex: 1;
+    min-width: 0;
+    overflow: visible;
+    clip-path: inset(0 -100vw 0 0);
+    margin: 0;
   }
 
   &__item {
-    aspect-ratio: 4/3;
+    width: rem(480);
   }
 
-  &__text {
-    display: flex;
-    flex-direction: column;
-    gap: rem(20);
-    padding: rem(20) 0;
+  &__card {
+    display: block;
+  }
+
+  &__thumb {
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
   }
 
   &__title {
@@ -44,12 +99,28 @@
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
+    min-height: 3em;
+    margin-top: rem(20);
     color: var(--color-text);
     font-size: rem(18);
     font-weight: 700;
+    word-break: keep-all;
+    transition: color 0.3s;
   }
 
   &__date {
-    color: var(--colot-text-sub);
+    margin-top: rem(10);
+    color: var(--color-text-sub);
+    font-size: rem(14);
+  }
+
+  &__card:hover {
+    .pr__img {
+      transform: scale(1.05);
+    }
+
+    .pr__title {
+      color: var(--color-primary);
+    }
   }
 }
