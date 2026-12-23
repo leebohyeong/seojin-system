@@ -1,0 +1,55 @@
+@use 'functions' as *;
+@use 'mixins' as *;
+
+.pr {
+  overflow: hidden;
+  background-color: var(--color-white);
+
+  &__inner {
+    display: flex;
+    gap: rem(60);
+    position: relative;
+    left: 12%;
+    padding: var(--section-py) var(--gutter);
+  }
+
+  &__intro {
+    min-width: rem(440);
+  }
+
+  &__more {
+    display: inline-block;
+    margin-top: rem(14);
+    padding: rem(4) 0;
+    font-size: rem(14);
+  }
+
+  &__arrow {
+    margin-left: rem(4);
+  }
+
+  &__item {
+    aspect-ratio: 4/3;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: rem(20);
+    padding: rem(20) 0;
+  }
+
+  &__title {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    color: var(--color-text);
+    font-size: rem(18);
+    font-weight: 700;
+  }
+
+  &__date {
+    color: var(--colot-text-sub);
+  }
+}
