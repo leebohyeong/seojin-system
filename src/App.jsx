@@ -11,6 +11,7 @@ import Business from './components/sections/Business';
 import Esg from './components/sections/Esg';
 import Recruit from './components/sections/Recruit';
 import Pr from './components/sections/Pr';
+import TopButton from './components/layout/TopButton';
 
 function App() {
   useEffect(() => {
@@ -42,6 +43,7 @@ function App() {
         <Pr />
       </main>
       <Footer />
+      <TopButton />
     </>
   );
 }

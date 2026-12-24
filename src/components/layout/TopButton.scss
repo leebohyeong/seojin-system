@@ -1,0 +1,37 @@
+@use 'functions' as *;
+
+.site-top {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  right: rem(40);
+  bottom: rem(40);
+  z-index: 9;
+  width: rem(48);
+  height: rem(48);
+  border-radius: 50%;
+  background-color: var(--color-primary-soft);
+  color: var(--color-white);
+  font-size: rem(16);
+  transform: translateY(rem(20));
+  transition:
+    opacity 0.3s,
+    visibility 0.3s,
+    background-color 0.3s,
+    transform 0.3s;
+
+  &.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  &:hover {
+    background-color: var(--color-primary);
+  }
+}
