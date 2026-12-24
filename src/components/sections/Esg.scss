@@ -10,17 +10,18 @@
     display: flex;
     align-items: flex-start;
     position: relative;
-    gap: rem(20);
-
-    html[lang='en'] & {
-      gap: rem(100);
-    }
+    gap: clamp(rem(20), 13vw, rem(260));
   }
 
   &__intro {
-    flex: 1;
+    flex-shrink: 0;
     position: sticky;
     top: rem(120);
+    width: clamp(rem(260), 23vw, rem(440));
+  }
+
+  .section-title__desc {
+    white-space: normal;
   }
 
   &__list {

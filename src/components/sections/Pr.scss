@@ -18,7 +18,7 @@
 
   &__intro {
     flex-shrink: 0;
-    width: clamp(260px, 23vw, 440px);
+    width: clamp(rem(260), 23vw, rem(440));
   }
 
   &__more {
