@@ -1,0 +1,87 @@
+@use 'functions' as *;
+@use 'mixins' as *;
+
+.site-footer {
+  background-color: var(--color-navy);
+  font-size: rem(14);
+
+  &__inner {
+    @include inner;
+
+    padding: rem(60) var(--gutter);
+  }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: rem(20);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  &__nav {
+    &-list {
+      display: flex;
+      gap: rem(24);
+      color: var(--color-white);
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: rem(20);
+    color: var(--color-primary-soft);
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: rem(8);
+    line-height: rem(24);
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+
+    &-item {
+      position: relative;
+      padding-right: rem(12);
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        width: 1px;
+        height: 60%;
+        right: rem(6);
+        transform: translateY(-50%);
+        background-color: var(--color-primary-soft);
+      }
+      &:last-child::after {
+        display: none;
+      }
+    }
+  }
+
+  &__address {
+    &-row {
+      display: flex;
+    }
+
+    &-value {
+      white-space: pre-line;
+      padding-left: rem(4);
+    }
+  }
+
+  &__privacy {
+    flex-shrink: 0;
+
+    &:hover {
+      color: var(--color-white);
+    }
+  }
+}

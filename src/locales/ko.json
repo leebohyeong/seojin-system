@@ -210,12 +210,12 @@
     "menus": ["회사개요", "제조역량", "사업분야", "ESG", "채용", "홍보센터"],
     "info": ["대표이사 전동규", "사업자번호 122-81-97712", "TEL 032-506-2760", "FAX 032-506-5760"],
     "addresses": [
-      { "label": "한국 본사", "value": "경기도 부천시 산업로 20-22" },
+      { "label": "한국 본사:", "value": "경기도 부천시 산업로 20-22" },
       {
-        "label": "베트남",
-        "value": "B1, B2, B3, B6, B7 Lot, Song Khe - Noi Hoang Industrial Park (North), Song Khe commune, Bac Giang city, Bac Giang province, Vietnam"
+        "label": "베트남:",
+        "value": "B1, B2, B3, B6, B7 Lot, Song Khe - Noi Hoang Industrial Park (North), \nSong Khe commune, Bac Giang city, Bac Giang province, Vietnam"
       },
-      { "label": "미국", "value": "8 Corporate Park, Suite 230, Irvine, CA 92606" }
+      { "label": "미국:", "value": "8 Corporate Park, Suite 230, Irvine, CA 92606" }
     ],
     "privacy": "개인정보처리방침",
     "copy": "© 2026 SEOJIN SYSTEM. All rights reserved."

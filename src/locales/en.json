@@ -253,12 +253,12 @@
       "FAX +82-32-506-5760"
     ],
     "addresses": [
-      { "label": "Korea HQ", "value": "20-22 Saneop-ro, Bucheon-si, Gyeonggi-do, Korea" },
+      { "label": "Korea HQ:", "value": "20-22 Saneop-ro, Bucheon-si, Gyeonggi-do, Korea" },
       {
-        "label": "Vietnam",
-        "value": "B1, B2, B3, B6, B7 Lot, Song Khe - Noi Hoang Industrial Park (North), Song Khe commune, Bac Giang city, Bac Giang province, Vietnam"
+        "label": "Vietnam:",
+        "value": "B1, B2, B3, B6, B7 Lot, Song Khe - Noi Hoang Industrial Park (North), \nSong Khe commune, Bac Giang city, Bac Giang province, Vietnam"
       },
-      { "label": "USA", "value": "8 Corporate Park, Suite 230, Irvine, CA 92606" }
+      { "label": "USA:", "value": "8 Corporate Park, Suite 230, Irvine, CA 92606" }
     ],
     "privacy": "Privacy Policy",
     "copy": "© 2026 SEOJIN SYSTEM. All rights reserved."
