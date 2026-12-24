@@ -23,7 +23,15 @@
     &-list {
       display: flex;
       gap: rem(24);
+    }
+
+    &-link {
       color: var(--color-white);
+      transition: color 0.2s;
+
+      &:hover {
+        color: var(--color-primary);
+      }
     }
   }
 

@@ -20,7 +20,9 @@ const Footer = () => {
             <ul className="site-footer__nav-list">
               {menus.map((menu, index) => (
                 <li key={index}>
-                  <a href={`#${menuIds[index]}`}>{menu}</a>
+                  <a href={`#${menuIds[index]}`} className="site-footer__nav-link">
+                    {menu}
+                  </a>
                 </li>
               ))}
             </ul>
