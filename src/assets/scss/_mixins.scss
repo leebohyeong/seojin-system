@@ -1,9 +1,9 @@
 @use 'sass:map';
 
 $breakpoints: (
-  'desktop': 1023px,
-  'tablet': 767px,
-  'mobile': 479px,
+  'tablet': 1024px,
+  'mobile': 768px,
+  'small': 480px,
 );
 
 @mixin respond($name) {

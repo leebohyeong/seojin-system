@@ -24,7 +24,7 @@
   &__line {
     display: block;
 
-    @include respond(desktop) {
+    @include respond(tablet) {
       display: inline;
     }
   }
@@ -37,7 +37,7 @@
     word-break: keep-all;
     white-space: pre-line;
 
-    @include respond(mobile) {
+    @include respond(small) {
       white-space: normal;
     }
   }
