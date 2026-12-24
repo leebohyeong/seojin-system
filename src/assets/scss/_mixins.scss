@@ -1,12 +1,11 @@
 @use 'sass:map';
 
 $breakpoints: (
-  'ipad': 1024px,
-  'tablet': 768px,
-  'mobile': 390px,
+  'desktop': 1023px,
+  'tablet': 767px,
+  'mobile': 479px,
 );
 
-// 사용: @include respond(tablet) { ... }  →  @media (max-width: 768px)
 @mixin respond($name) {
   @if not map.has-key($breakpoints, $name) {
     @error "Unknown breakpoint: #{$name}";

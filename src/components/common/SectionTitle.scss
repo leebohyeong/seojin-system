@@ -24,7 +24,7 @@
   &__line {
     display: block;
 
-    @include respond(ipad) {
+    @include respond(desktop) {
       display: inline;
     }
   }
