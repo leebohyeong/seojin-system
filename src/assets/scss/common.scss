@@ -26,6 +26,10 @@ body {
   line-height: 1.5;
 }
 
+html {
+  scroll-padding-top: 5.25rem; //84px, 헤더높이
+}
+
 html[lang='en'] body {
   font-family: var(--font-en);
 }
