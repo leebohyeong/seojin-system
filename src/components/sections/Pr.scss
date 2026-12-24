@@ -23,14 +23,35 @@
 
   &__more {
     display: inline-block;
+    position: relative;
     margin-top: rem(14);
     padding: rem(4) 0;
     color: var(--color-text);
     font-size: rem(14);
     font-weight: 700;
+    transition: color 0.3s;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--color-primary);
+      transition: width 0.3s;
+    }
 
     &-icon {
       margin-left: rem(4);
+    }
+
+    &:hover {
+      color: var(--color-primary);
+
+      &::after {
+        width: 100%;
+      }
     }
   }
 
@@ -51,6 +72,7 @@
     color: #fff;
     font-size: rem(16);
     cursor: pointer;
+    transition: background-color 0.3s;
 
     &:hover:not(.swiper-button-disabled) {
       background-color: var(--color-primary);
