@@ -12,10 +12,15 @@
   color: var(--color-text);
   font-size: rem(14);
   cursor: pointer;
+  transition:
+    border-color 0.3s,
+    background-color 0.3s,
+    color 0.2s;
 
   &__arrow {
     font-size: rem(14);
     color: inherit;
+    transition: transform 0.4s;
   }
 
   &--outline {
@@ -31,5 +36,15 @@
   &--white {
     background-color: var(--color-white);
     border-color: transparent;
+  }
+
+  &:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+
+    .button__arrow {
+      transform: translateX(rem(4));
+    }
   }
 }
