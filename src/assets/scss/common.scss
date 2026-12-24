@@ -4,6 +4,7 @@
   --font-en: 'Montserrat Variable', 'Noto Sans KR Variable', sans-serif;
 
   //Size
+  --header-height: 84px;
   --max-width: 1440px;
   --gutter: 1.25rem; //20px
   --section-py: 6.25rem; //100px
@@ -27,7 +28,7 @@ body {
 }
 
 html {
-  scroll-padding-top: 5.25rem; //84px, 헤더높이
+  scroll-padding-top: var(--header-height);
 }
 
 html[lang='en'] body {
