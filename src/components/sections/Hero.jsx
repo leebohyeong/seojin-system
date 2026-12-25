@@ -34,6 +34,7 @@ const Hero = () => {
             pin: true,
             scrub: 0.6,
             invalidateOnRefresh: true,
+            refreshPriority: 1,
           },
         });
 
