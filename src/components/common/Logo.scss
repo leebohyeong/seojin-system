@@ -1,4 +1,5 @@
 @use 'functions' as *;
+@use 'mixins' as *;
 
 .logo {
   display: grid;
@@ -9,6 +10,14 @@
     width: auto;
     height: rem(40);
     transition: opacity 0.3s;
+
+    @include respond(tablet) {
+      height: rem(32);
+    }
+
+    @include respond(small) {
+      height: rem(28);
+    }
   }
 
   img:last-child {
@@ -23,5 +32,15 @@
 
   img:last-child {
     opacity: 1;
+  }
+}
+
+.site-header.is-open .logo {
+  img:first-child {
+    opacity: 1;
+  }
+
+  img:last-child {
+    opacity: 0;
   }
 }

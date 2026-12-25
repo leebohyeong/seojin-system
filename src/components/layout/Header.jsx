@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { useTranslation } from 'react-i18next';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
 import Logo from '../common/Logo';
 import './Header.scss';
 
@@ -9,10 +11,6 @@ const menuIds = ['about', 'manufacturing', 'business', 'esg', 'recruit', 'pr'];
 const Header = () => {
   const { t, i18n } = useTranslation();
   const currentLang = i18n.language;
-
-  const menus = t('header.menus', {
-    returnObjects: true,
-  });
 
   const changeLang = (lang) => {
     if (lang === currentLang) return;
@@ -28,8 +26,32 @@ const Header = () => {
     }, 250);
   };
 
-  const [isScrolled, setIsScrolled] = useState(false);
+  const menus = t('header.menus', {
+    returnObjects: true,
+  });
+
   const headerRef = useRef(null);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+
+  const langButtons = (
+    <>
+      <button
+        type="button"
+        className={clsx('site-header__lang-btn', currentLang === 'ko' && 'is-active')}
+        onClick={() => changeLang('ko')}
+      >
+        KR
+      </button>
+      <button
+        type="button"
+        className={clsx('site-header__lang-btn', currentLang === 'en' && 'is-active')}
+        onClick={() => changeLang('en')}
+      >
+        EN
+      </button>
+    </>
+  );
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > headerRef.current.offsetHeight);
@@ -40,7 +62,10 @@ const Header = () => {
   }, []);
 
   return (
-    <header ref={headerRef} className={clsx('site-header', isScrolled && 'is-scrolled')}>
+    <header
+      ref={headerRef}
+      className={clsx('site-header', isScrolled && 'is-scrolled', isOpen && 'is-open')}
+    >
       <div className="site-header__inner">
         <Logo />
         <nav className="site-header__nav">
@@ -54,22 +79,37 @@ const Header = () => {
             ))}
           </ul>
         </nav>
-        <div className="site-header__lang">
-          <button
-            type="button"
-            className={clsx('site-header__lang-btn', currentLang === 'ko' && 'is-active')}
-            onClick={() => changeLang('ko')}
-          >
-            KR
-          </button>
-          <button
-            type="button"
-            className={clsx('site-header__lang-btn', currentLang === 'en' && 'is-active')}
-            onClick={() => changeLang('en')}
-          >
-            EN
-          </button>
-        </div>
+        <div className="site-header__lang">{langButtons}</div>
+        <button
+          type="button"
+          className="site-header__toggle"
+          aria-label={t(isOpen ? 'common.menuClose' : 'common.menuOpen')}
+          aria-expanded={isOpen}
+          onClick={() => setIsOpen(!isOpen)}
+        >
+          <span className="site-header__toggle-line" />
+          <span className="site-header__toggle-line" />
+          <span className="site-header__toggle-line" />
+        </button>
+      </div>
+
+      <div className="site-header__dim"></div>
+
+      <div className="site-header__panel">
+        <nav className="site-header__panel-nav">
+          <ul>
+            {menus.map((menu, index) => (
+              <li key={index}>
+                <a href={`#${menuIds[index]}`} className="site-header__panel-link">
+                  {menu}
+                  <FontAwesomeIcon icon={faAngleRight} className="site-header__panel-arrow" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div className="site-header__panel-lang">{langButtons}</div>
       </div>
     </header>
   );
