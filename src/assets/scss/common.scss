@@ -1,13 +1,16 @@
+@use 'functions' as *;
+@use 'mixins' as *;
+
 :root {
   //font
   --font-base: 'Noto Sans KR Variable', sans-serif;
   --font-en: 'Montserrat Variable', 'Noto Sans KR Variable', sans-serif;
 
   //Size
-  --header-height: 84px;
+  --header-height: #{rem(84)};
   --max-width: 1440px;
-  --gutter: 1.25rem; //20px
-  --section-py: 6.25rem; //100px
+  --gutter: #{rem(20)};
+  --section-py: #{rem(100)};
 
   //Colors
   --color-primary: #0a7cff;
@@ -19,6 +22,14 @@
   --color-bg-black: #010204;
   --color-navy: #07101f;
   --color-white: #fff;
+
+  @include respond(tablet) {
+    --header-height: #{rem(72)};
+  }
+
+  @include respond(small) {
+    --header-height: #{rem(60)};
+  }
 }
 
 body {
