@@ -1,4 +1,5 @@
 @use 'functions' as *;
+@use 'mixins' as *;
 
 .hero {
   overflow: hidden;
@@ -6,6 +7,10 @@
   height: 100vh;
   min-height: 720px;
   background-color: var(--color-navy);
+
+  @include respond(mobile) {
+    height: 100svh;
+  }
 
   &__text {
     display: flex;
@@ -19,17 +24,50 @@
     padding: 0 var(--gutter);
     color: var(--color-white);
     text-align: center;
+
+    @include respond(mobile) {
+      z-index: 1;
+      inset: 0;
+      justify-content: center;
+    }
   }
 
   &__title {
-    font-size: clamp(rem(50), 5vw, rem(60));
+    font-size: clamp(rem(40), 5vw, rem(60));
     font-weight: 700;
     line-height: 1.2;
+
+    @include respond(mobile) {
+      font-size: rem(32);
+      line-height: inherit;
+    }
+
+    @include respond(small) {
+      font-size: rem(28);
+    }
+
+    html[lang='en'] & {
+      font-size: clamp(rem(36), 3vw, rem(48));
+
+      @include respond(mobile) {
+        font-size: rem(28);
+      }
+
+      @include respond(small) {
+        font-size: rem(24);
+      }
+    }
 
     strong {
       white-space: nowrap;
       color: var(--color-primary);
       font-weight: inherit;
+
+      html[lang='en'] & {
+        @include respond(mobile) {
+          white-space: normal;
+        }
+      }
     }
   }
 
@@ -37,6 +75,20 @@
     color: var(--color-primary-soft);
     font-size: rem(20);
     font-weight: 500;
+    word-break: keep-all;
+
+    @include respond(mobile) {
+      font-size: rem(16);
+      line-height: 1.7;
+    }
+
+    @include respond(small) {
+      font-size: rem(14);
+
+      br {
+        display: none;
+      }
+    }
   }
 
   &__video {
@@ -46,9 +98,18 @@
     width: max(46%, #{rem(600)});
     aspect-ratio: 16/9;
     object-fit: cover;
+
+    @include respond(mobile) {
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      aspect-ratio: auto;
+    }
   }
 
   &__expanded {
+    opacity: 0;
+    word-break: keep-all;
     position: absolute;
     inset: 0;
     display: flex;
@@ -56,18 +117,20 @@
     align-items: center;
     padding: 0 var(--gutter);
     color: var(--color-white);
-    background-color: rgba(4, 8, 18, 0.55);
+    background-color: rgba(4, 8, 18, 0.65);
     text-align: center;
-    word-break: keep-all;
-    opacity: 0;
+
+    @include respond(mobile) {
+      opacity: 1;
+    }
   }
 
   &__expanded-title {
     font-size: clamp(#{rem(40)}, 4vw, #{rem(60)});
     line-height: 1.3;
-  }
-}
 
-html[lang='en'] .hero__title {
-  font-size: clamp(#{rem(36)}, 3vw, #{rem(48)});
+    @include respond(mobile) {
+      display: none;
+    }
+  }
 }

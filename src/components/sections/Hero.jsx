@@ -54,6 +54,13 @@ const Hero = () => {
           .fromTo(expandedTitleRef.current, { y: 60 }, { y: 0, duration: 0.35 }, 0.85)
           .to({}, { duration: 0.3 }, 1);
       });
+
+      mm.add('(max-width: 768px)', () => {
+        gsap.set(
+          [textRef.current, videoRef.current, expandedRef.current, expandedTitleRef.current],
+          { clearProps: 'all' },
+        );
+      });
     },
     { scope: heroRef },
   );
