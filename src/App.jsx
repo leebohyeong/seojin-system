@@ -1,5 +1,6 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Header from './components/layout/Header';
@@ -14,10 +15,13 @@ import Pr from './components/sections/Pr';
 import TopButton from './components/layout/TopButton';
 
 function App() {
+  const lenisRef = useRef(null);
+
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const lenis = new Lenis({ anchors: true });
+    lenisRef.current = lenis;
     lenis.on('scroll', ScrollTrigger.update);
 
     const tick = (time) => lenis.raf(time * 1000);
@@ -27,12 +31,13 @@ function App() {
     return () => {
       gsap.ticker.remove(tick);
       lenis.destroy();
+      lenisRef.current = null;
     };
   }, []);
 
   return (
     <>
-      <Header />
+      <Header lenisRef={lenisRef} />
       <main>
         <Hero />
         <About />

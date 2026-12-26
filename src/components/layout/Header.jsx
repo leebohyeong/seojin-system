@@ -8,7 +8,7 @@ import './Header.scss';
 
 const menuIds = ['about', 'manufacturing', 'business', 'esg', 'recruit', 'pr'];
 
-const Header = () => {
+const Header = ({ lenisRef }) => {
   const { t, i18n } = useTranslation();
   const currentLang = i18n.language;
 
@@ -33,6 +33,7 @@ const Header = () => {
   const headerRef = useRef(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
+  const closeMenu = () => setIsOpen(false);
 
   const langButtons = (
     <>
@@ -60,6 +61,36 @@ const Header = () => {
     window.addEventListener('scroll', onScroll);
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setIsOpen(false);
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen]);
+
+  useEffect(() => {
+    const pcMediaQuery = window.matchMedia('(min-width: 1025px)');
+
+    const onChange = (e) => {
+      if (e.matches) setIsOpen(false);
+    };
+
+    pcMediaQuery.addEventListener('change', onChange);
+    return () => pcMediaQuery.removeEventListener('change', onChange);
+  }, []);
+
+  useEffect(() => {
+    const lenis = lenisRef.current;
+    if (!lenis) return;
+
+    if (isOpen) lenis.stop();
+    else lenis.start();
+  }, [isOpen, lenisRef]);
 
   return (
     <header
@@ -93,14 +124,18 @@ const Header = () => {
         </button>
       </div>
 
-      <div className="site-header__dim"></div>
+      <div className="site-header__dim" onClick={closeMenu} />
 
       <div className="site-header__panel">
         <nav className="site-header__panel-nav">
           <ul>
             {menus.map((menu, index) => (
               <li key={index}>
-                <a href={`#${menuIds[index]}`} className="site-header__panel-link">
+                <a
+                  href={`#${menuIds[index]}`}
+                  className="site-header__panel-link"
+                  onClick={closeMenu}
+                >
                   {menu}
                   <FontAwesomeIcon icon={faAngleRight} className="site-header__panel-arrow" />
                 </a>
