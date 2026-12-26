@@ -25,10 +25,12 @@
 
   @include respond(tablet) {
     --header-height: #{rem(72)};
+    --section-py: #{rem(80)};
   }
 
   @include respond(small) {
     --header-height: #{rem(60)};
+    --section-py: #{rem(60)};
   }
 }
 

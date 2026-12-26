@@ -10,6 +10,10 @@
     letter-spacing: 0.154em;
     text-transform: uppercase;
     line-height: normal;
+
+    @include respond(small) {
+      font-size: rem(12);
+    }
   }
 
   &__title {
@@ -19,6 +23,14 @@
     font-weight: 700;
     line-height: normal;
     word-break: keep-all;
+
+    @include respond(tablet) {
+      font-size: rem(28);
+    }
+
+    @include respond(mobile) {
+      font-size: rem(24);
+    }
   }
 
   &__line {
@@ -36,6 +48,10 @@
     line-height: rem(24);
     word-break: keep-all;
     white-space: pre-line;
+
+    @include respond(tablet) {
+      margin-top: rem(8);
+    }
 
     @include respond(small) {
       white-space: normal;
