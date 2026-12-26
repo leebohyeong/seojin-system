@@ -13,6 +13,11 @@
     display: flex;
     height: rem(560);
     margin-top: rem(60);
+
+    @include respond(tablet) {
+      flex-direction: column;
+      height: auto;
+    }
   }
 
   &__panel {
@@ -20,8 +25,27 @@
     min-width: 0;
     transition: flex 0.5s;
 
+    @include respond(tablet) {
+      flex: none;
+      height: rem(120);
+      transition: height 0.5s;
+    }
+
+    @include respond(mobile) {
+      height: rem(96);
+    }
+
     &.is-active {
       flex: 3;
+
+      @include respond(tablet) {
+        flex: none;
+        height: rem(280);
+      }
+
+      @include respond(mobile) {
+        height: rem(340);
+      }
 
       #{$block}__desc {
         display: block;
@@ -92,9 +116,12 @@
 
   &__desc,
   &__tags {
-    // 평소 480px, 화면이 좁아지면 화면 폭의 30%
     width: min(#{rem(480)}, 30vw);
     display: none;
+
+    @include respond(tablet) {
+      width: auto;
+    }
   }
 
   &__desc {

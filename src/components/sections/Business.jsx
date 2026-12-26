@@ -33,7 +33,9 @@ const Business = () => {
                 className="business__button"
                 aria-expanded={active === i}
                 onClick={() => setActive(i)}
-                onMouseEnter={() => setActive(i)}
+                onMouseEnter={() => {
+                  if (window.matchMedia('(min-width: 1025px)').matches) setActive(i);
+                }}
               >
                 <img className="business__img" src={imageFiles[i]} alt="" loading="lazy" />
                 <span className="business__content">
