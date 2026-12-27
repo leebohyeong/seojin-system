@@ -5,6 +5,12 @@
   $block: &;
   background-color: var(--color-bg);
 
+  @include respond(tablet) {
+    .section-title__desc {
+      white-space: normal;
+    }
+  }
+
   &__inner {
     @include inner;
   }
