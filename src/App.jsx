@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { useTranslation } from 'react-i18next';
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import gsap from 'gsap';
@@ -16,6 +17,7 @@ import TopButton from './components/layout/TopButton';
 
 function App() {
   const lenisRef = useRef(null);
+  const { i18n } = useTranslation();
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -33,6 +35,16 @@ function App() {
       lenis.destroy();
       lenisRef.current = null;
     };
+  }, []);
+
+  useEffect(() => {
+    ScrollTrigger.refresh();
+  }, [i18n.language]);
+
+  useEffect(() => {
+    const onFontsLoaded = () => ScrollTrigger.refresh();
+    document.fonts.addEventListener('loadingdone', onFontsLoaded);
+    return () => document.fonts.removeEventListener('loadingdone', onFontsLoaded);
   }, []);
 
   return (
