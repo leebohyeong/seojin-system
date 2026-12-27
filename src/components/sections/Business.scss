@@ -23,9 +23,6 @@
     @include respond(tablet) {
       flex-direction: column;
       height: auto;
-    }
-
-    @include respond(mobile) {
       margin-top: rem(40);
     }
   }

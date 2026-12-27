@@ -42,6 +42,7 @@
   }
 
   &__desc {
+    max-width: rem(640);
     margin-top: rem(14);
     color: var(--color-text-sub);
     font-size: rem(14);
