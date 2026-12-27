@@ -18,6 +18,10 @@
       flex-direction: column;
       height: auto;
     }
+
+    @include respond(mobile) {
+      margin-top: rem(40);
+    }
   }
 
   &__panel {
