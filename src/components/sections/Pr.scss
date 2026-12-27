@@ -14,11 +14,20 @@
 
     display: flex;
     gap: rem(60);
+
+    @include respond(tablet) {
+      flex-direction: column;
+      gap: rem(40);
+    }
   }
 
   &__intro {
     flex-shrink: 0;
     width: clamp(rem(260), 23vw, rem(440));
+
+    @include respond(tablet) {
+      width: 100%;
+    }
   }
 
   &__more {
@@ -59,6 +68,11 @@
     display: flex;
     gap: rem(14);
     margin-top: rem(40);
+
+    @include respond(tablet) {
+      justify-content: flex-end;
+      margin-top: rem(20);
+    }
   }
 
   &__nav-btn {
@@ -73,6 +87,11 @@
     font-size: rem(16);
     cursor: pointer;
     transition: background-color 0.3s;
+
+    @include respond(small) {
+      width: rem(40);
+      height: rem(40);
+    }
 
     &:hover:not(.swiper-button-disabled) {
       background-color: var(--color-primary);
@@ -95,6 +114,18 @@
 
   &__item {
     width: rem(480);
+
+    @include respond(tablet) {
+      width: 45%;
+    }
+
+    @include respond(mobile) {
+      width: 40%;
+    }
+
+    @include respond(small) {
+      width: 83%;
+    }
   }
 
   &__card {
@@ -126,6 +157,11 @@
     font-weight: 700;
     word-break: keep-all;
     transition: color 0.3s;
+
+    @include respond(mobile) {
+      margin-top: rem(10);
+      font-size: rem(14);
+    }
   }
 
   &__date {

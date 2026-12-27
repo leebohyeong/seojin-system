@@ -43,7 +43,8 @@ const Pr = () => {
           modules={[Navigation]}
           navigation={{ prevEl: '.pr__prev', nextEl: '.pr__next' }}
           slidesPerView="auto"
-          spaceBetween={24}
+          spaceBetween={20}
+          breakpoints={{ 1025: { spaceBetween: 24 } }}
         >
           {items.map((item, i) => (
             <SwiperSlide key={item.title} className="pr__item">
