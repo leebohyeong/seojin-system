@@ -89,12 +89,20 @@
     justify-content: space-between;
     height: 100%;
     padding: rem(20);
+
+    @include respond(mobile) {
+      padding: rem(12) rem(20);
+    }
   }
 
   &__num {
     font-family: var(--font-en);
     font-size: rem(16);
     font-weight: 700;
+
+    @include respond(small) {
+      font-size: rem(14);
+    }
   }
 
   &__text {
@@ -105,6 +113,10 @@
     display: block;
     font-family: var(--font-en);
     font-size: rem(14);
+
+    @include respond(small) {
+      font-size: rem(12);
+    }
   }
 
   &__name {
@@ -112,6 +124,14 @@
     font-size: rem(18);
     font-weight: 700;
     word-break: keep-all;
+
+    @include respond(mobile) {
+      font-size: rem(16);
+    }
+
+    @include respond(small) {
+      font-size: rem(14);
+    }
   }
 
   &__desc,
@@ -128,6 +148,10 @@
     margin-top: rem(20);
     font-size: rem(16);
     word-break: keep-all;
+
+    @include respond(mobile) {
+      font-size: rem(14);
+    }
   }
 
   &__tags {
