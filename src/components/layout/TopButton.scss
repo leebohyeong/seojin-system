@@ -1,4 +1,5 @@
 @use 'functions' as *;
+@use 'mixins' as *;
 
 .site-top {
   opacity: 0;
@@ -24,6 +25,19 @@
     background-color 0.3s,
     transform 0.3s;
 
+  @include respond(tablet) {
+    right: rem(20);
+    bottom: rem(20);
+  }
+
+  @include respond(small) {
+    right: rem(16);
+    bottom: rem(16);
+    width: rem(40);
+    height: rem(40);
+    font-size: rem(14);
+  }
+
   &.is-visible {
     opacity: 1;
     visibility: visible;
@@ -31,7 +45,9 @@
     transform: translateY(0);
   }
 
-  &:hover {
-    background-color: var(--color-primary);
+  @media (hover: hover) {
+    &:hover {
+      background-color: var(--color-primary);
+    }
   }
 }
