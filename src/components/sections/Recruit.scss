@@ -6,6 +6,10 @@
   background: url('../../assets/images/recruit/recruit_bg.jpg') no-repeat center/cover;
   background-attachment: fixed;
 
+  @media (hover: none) {
+    background-attachment: scroll;
+  }
+
   &::before {
     content: '';
     position: absolute;
@@ -24,20 +28,45 @@
     position: relative;
     color: var(--color-white);
     text-align: center;
+
+    @include respond(tablet) {
+      padding: rem(120) var(--gutter);
+    }
   }
 
   &__title {
     font-size: rem(40);
     font-weight: 700;
+
+    @include respond(tablet) {
+      font-size: rem(28);
+    }
+
+    @include respond(mobile) {
+      font-size: rem(24);
+      white-space: pre-line;
+    }
   }
 
   &__desc {
     margin-top: rem(14);
     white-space: pre-line;
+    word-break: keep-all;
+
+    @include respond(mobile) {
+      white-space: normal;
+      font-size: rem(15);
+    }
   }
 
   &__buttons {
     display: flex;
     gap: rem(14);
+
+    .button {
+      @include respond(small) {
+        padding: 0 rem(16);
+      }
+    }
   }
 }
