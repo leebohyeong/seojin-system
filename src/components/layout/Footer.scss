@@ -59,7 +59,7 @@
 
     @include respond(mobile) {
       flex-direction: column-reverse;
-      gap: rem(20);
+      gap: rem(12);
     }
   }
 
@@ -116,6 +116,12 @@
   }
 
   &__address {
+    @include respond(mobile) {
+      padding: rem(12) 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.3);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
     &-row {
       display: flex;
     }
